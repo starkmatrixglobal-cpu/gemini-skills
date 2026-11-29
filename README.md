@@ -111,4 +111,4 @@ Gemini API MCP and Skills in [the docs](https://aistudio.google.com/docs/coding-
 
 This is not an officially supported Google product. This project is not
 eligible for the [Google Open Source Software Vulnerability Rewards
-Program](https://bughunters.google.com/open-source-security).
+Program](https://bughunters.google.com/open-source-security). 
